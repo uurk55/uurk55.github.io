@@ -18,7 +18,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest' # Her zaman en güncel Hugo'yu kullan
+          hugo-version: '0.164.0' # Match the last known working production version
           extended: true
 
       - name: Build Site
